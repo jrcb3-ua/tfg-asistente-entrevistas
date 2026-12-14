@@ -1,0 +1,18 @@
+{
+  "fichero": "E01_feijoo_moya.wav",
+  "duracion_audio_s": 787.4,
+  "ventanas": 3145,
+  "ventanas_con_voz": 3144,
+  "turnos": 32,
+  "reparto_de_voz_%": {
+    "HABLANTE_0": 83.5,
+    "HABLANTE_1": 16.5
+  },
+  "tiempo_carga_modelo_s": 0.02,
+  "tiempo_proceso_s": 10.1,
+  "RTF": 0.013,
+  "equipo": {
+    "plataforma": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+    "procesador": "x86_64"
+  }
+}

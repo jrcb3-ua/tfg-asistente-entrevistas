@@ -1,0 +1,18 @@
+{
+  "fichero": "E03_internet_muerto.wav",
+  "duracion_audio_s": 796.8,
+  "ventanas": 3182,
+  "ventanas_con_voz": 3182,
+  "turnos": 27,
+  "reparto_de_voz_%": {
+    "HABLANTE_0": 84.1,
+    "HABLANTE_1": 15.9
+  },
+  "tiempo_carga_modelo_s": 0.02,
+  "tiempo_proceso_s": 10.2,
+  "RTF": 0.013,
+  "equipo": {
+    "plataforma": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+    "procesador": "x86_64"
+  }
+}

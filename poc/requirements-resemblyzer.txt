@@ -1,0 +1,5 @@
+# Solo para poc_diarizacion_resemblyzer.py (ya ejecutado en el entorno de Claude).
+# En Windows con Python 3.13, resemblyzer necesita compilar webrtcvad (Visual C++ Build Tools).
+resemblyzer>=0.1.4
+scikit-learn>=1.3
+scipy>=1.10

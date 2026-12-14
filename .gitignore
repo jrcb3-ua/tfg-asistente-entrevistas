@@ -1,0 +1,54 @@
+# --- Datos personales y con derechos: NUNCA al repositorio (RGPD) ---
+datos/
+*.wav
+*.mp3
+*.mp4
+*.m4a
+*.flac
+*.ogg
+*.webm
+grabaciones/
+resultados_poc/
+
+# Bases de datos locales y almacenes vectoriales
+*.db
+*.sqlite
+*.sqlite3
+chroma/
+lancedb/
+vector_store/
+
+# Modelos descargados
+modelos/
+models/
+*.pt
+*.bin
+*.onnx
+*.gguf
+
+# Secretos
+.env
+.env.*
+*.key
+hf_token*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Herramientas y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Notas temporales de tfg-feature
+docs/tfg/.wip.md

@@ -1,0 +1,4 @@
+.venv/
+resultados_poc/
+__pycache__/
+*.wav
