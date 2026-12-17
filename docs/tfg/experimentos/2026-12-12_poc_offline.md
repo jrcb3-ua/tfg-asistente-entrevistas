@@ -72,7 +72,7 @@ Equipo de referencia: Windows 11 · CPU **AMD Ryzen 5 5600X** (6 núcleos / 12 h
 |---|---|---|---|
 | 1 | `pip install` falla compilando `webrtcvad` («Microsoft Visual C++ 14.0 or greater is required») | `resemblyzer` depende de `webrtcvad`, sin rueda precompilada para Python 3.13 en Windows | `resemblyzer` sale de `requirements-poc.txt` a `requirements-resemblyzer.txt` (solo lo usa la Parte A) |
 | 2 | PyTorch con CUDA instalado se sustituye por una versión más nueva solo-CPU (2.15) y queda descompensado con torchaudio 2.11+cu128 | Al resolver `pyannote.audio`, pip elige la última versión de PyTorch de PyPI | Instalar PyTorch y el resto en un solo comando, fijando `torch==2.11.0+cu128` |
-| 3 | `import torch` falla: `WinError 4551 · Una directiva de Control de aplicaciones bloqueó este archivo` (`caffe2_nvrtc.dll`) | **Smart App Control** de Windows 11 bloquea DLL sin firma reconocida; no admite excepciones y desactivarlo es irreversible sin reinstalar Windows | Ejecutar los modelos en un **contenedor Docker con GPU** (ADR-001): `poc/EJECUTAR_POC_DOCKER.bat` |
+| 3 | `import torch` falla: `WinError 4551 · Una directiva de Control de aplicaciones bloqueó este archivo` (`caffe2_nvrtc.dll`) | **Smart App Control** de Windows 11 bloquea DLL sin firma reconocida; no admite excepciones y desactivarlo es irreversible sin reinstalar Windows | Ejecutar los modelos en un **contenedor Docker con GPU** (ADR-001): `poc/poc/ejecutar_docker.ps1` |
 | 4 | faster-whisper falla al abrir el WAV: `open() got an unexpected keyword argument 'metadata_errors'` | PyAV 19 eliminó ese argumento y faster-whisper 1.2.1 aún lo usa | Pasar a Whisper el audio ya cargado con `soundfile` (igual que a pyannote), sin PyAV |
 
 ### Diferencia GPU / CPU según la bibliografía

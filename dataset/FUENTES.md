@@ -5,8 +5,8 @@
 ## Herramienta de búsqueda y descarga
 
 `dataset/herramientas/` contiene una imagen Docker con yt-dlp:
-- `BUSCAR_YOUTUBE.bat` → busca simulacros de entrevistas y guarda id, duración, canal y título en `D:\TFG\datos\busqueda_youtube.tsv`.
-- `DESCARGAR_YOUTUBE.bat` → descarga solo el audio de las URL listadas en `D:\TFG\datos\descargas_youtube.txt` (formato `E07 https://...`) a `datos\originales\`, junto con sus metadatos (`.info.json`).
+- `scripts\windows\tareas.ps1 -Accion youtube_buscar` → busca simulacros de entrevistas y guarda id, duración, canal y título en `D:\TFG\datos\busqueda_youtube.tsv`.
+- `scripts\windows\tareas.ps1 -Accion youtube_descargar` → descarga solo el audio de las URL listadas en `D:\TFG\datos\descargas_youtube.txt` (formato `E07 https://...`) a `datos\originales\`, junto con sus metadatos (`.info.json`).
 
 ## Registro inicial (12/12/2026)
 

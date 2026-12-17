@@ -29,6 +29,7 @@ models/
 # Secretos
 .env
 .env.*
+!.env.example
 *.key
 hf_token*
 
@@ -50,5 +51,14 @@ build/
 .DS_Store
 Thumbs.db
 
+# Copias de seguridad de bases de datos y registros locales
+*.db-wal
+*.db-shm
+logs/
+
 # Notas temporales de tfg-feature
 docs/tfg/.wip.md
+
+# Lanzadores de doble clic de uso local (Windows). Las tareas reproducibles están en
+# scripts/windows/tareas.ps1 (y en docker compose para Linux/macOS); cada cual puede crearse sus .bat.
+*.bat

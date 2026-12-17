@@ -1,0 +1,42 @@
+# Uso (desde la raíz del repositorio):
+#   docker compose build                      construir la imagen (la primera vez, ~10-15 min)
+#   docker compose run --rm pruebas           ejecutar los tests
+#   docker compose run --rm app asistente ... cualquier orden de la CLI (con GPU)
+# Los datos (audio, referencias, base de datos) están fuera del repositorio, en ../../datos (D:\TFG\datos).
+x-comun: &comun
+  image: tfg-asistente:0.1
+  build:
+    context: .
+    dockerfile: docker/Dockerfile
+  working_dir: /app
+  env_file:
+    - path: .env        # HF_TOKEN (ver .env.example); opcional
+      required: false
+  volumes:
+    - ../../datos:/datos
+    - ./src:/app/src
+    - ./tests:/app/tests
+    - ./docs:/app/docs
+    - ./.gitignore:/app/.gitignore:ro   # lo comprueba tests/test_repositorio.py (RNF-12)
+    - tfg-modelos:/modelos
+
+services:
+  app:
+    <<: *comun
+    ports:
+      - "127.0.0.1:8000:8000"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+
+  pruebas:
+    <<: *comun
+    command: ["pytest", "-q", "-p", "no:cacheprovider"]
+
+volumes:
+  tfg-modelos:
+    name: tfg-modelos  # mismo volumen que la PoC: reutiliza los modelos ya descargados

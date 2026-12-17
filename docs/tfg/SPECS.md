@@ -1,6 +1,6 @@
 # Especificaciones del TFG
 
-> Última actualización: 2026-12-12 · Tarjeta 0.4
+> Última actualización: 2026-12-17 · Tarjeta 0.4
 > Fuentes: enunciado del cliente (`D:\TFG\Materiales\AsistenteEntrevistasTiempoReal.pdf`), esquema de arquitectura (`esquema_funcionamiento.svg`) y tablero de Trello «TFG - Jose Ramon».
 
 ## Cómo leer este documento
@@ -13,7 +13,7 @@
 
 ## Alcance
 
-**Qué hace el sistema.** Es una aplicación de escritorio para el portátil del entrevistador que, durante una entrevista:
+**Qué hace el sistema.** Es una aplicación local que se ejecuta en el portátil del entrevistador y se usa desde su navegador (ADR-005), y que, durante una entrevista:
 1. captura el audio del micrófono;
 2. lo transcribe en local en tiempo real e identifica quién habla;
 3. agrupa la conversación en bloques y los resume de forma progresiva sin desbordar la ventana de contexto del LLM;
@@ -41,7 +41,7 @@ Al terminar, permite revisar, editar y exportar la transcripción y el resumen. 
 | RF-07 | Extraer temas y preguntas a priori con revisión del usuario | Alta | Pendiente | Test | 3.4 |
 | RF-08 | Definir y editar manualmente los temas a cubrir | Alta | Pendiente | Test | 3.4 |
 | RF-09 | Capturar audio de un micrófono seleccionable | Alta | Pendiente | Test + Revisión manual | 2.1 |
-| RF-10 | Usar un fichero de audio como fuente simulada en tiempo real | Alta | Pendiente | Test | 1.3 |
+| RF-10 | Usar un fichero de audio como fuente simulada en tiempo real | Alta | Cumplido | Test | 1.3 |
 | RF-11 | Transcribir en streaming con texto parcial y confirmado | Alta | Pendiente | Test + Experimento | 2.1 |
 | RF-12 | Diarizar en directo distinguiendo entrevistador y entrevistado | Alta | Pendiente | Test + Experimento | 2.2 |
 | RF-13 | Generar y guardar segmentos con hablante, tiempos, texto y confianza | Alta | Pendiente | Test | 2.3 |
@@ -69,27 +69,27 @@ Al terminar, permite revisar, editar y exportar la transcripción y el resumen. 
 | RF-35 | Seleccionar el micrófono | Alta | Pendiente | Test | 5.2 |
 | RF-36 | Seleccionar los modelos de ASR y LLM | Media | Pendiente | Test | 5.2 |
 | RF-37 | Configurar el estilo de las preguntas y el criterio de bloque | Media | Pendiente | Test | 5.2 |
-| RF-38 | Calcular WER, DER y latencia sobre el dataset | Alta | Pendiente | Test + Experimento | 1.3, 6.1 |
+| RF-38 | Calcular WER, DER y latencia sobre el dataset | Alta | Cumplido | Test + Experimento | 1.3, 6.1 |
 | RF-39 | Calcular métricas de resumen, alucinación, coste y cobertura de temas | Alta | Pendiente | Experimento | 6.1 |
 | RF-40 | Vista de Evaluación para lanzar la evaluación y ver métricas | Media | Pendiente | Test + Revisión manual | 6.1 |
 | RF-41 | Exigir el registro de consentimiento antes de iniciar una sesión | Alta | Pendiente | Test | 5.5 |
 | RF-42 | Proteger el acceso con contraseña | Alta | Pendiente | Test | 5.5 |
-| RF-43 | Borrar por completo los datos de una entrevista | Media | Pendiente | Test | 5.5 |
+| RF-43 | Borrar por completo los datos de una entrevista | Media | Parcial | Test | 5.5 |
 | RNF-01 | Todo el procesamiento es local por defecto | Alta | Pendiente | Test | 1.4, 6.1 |
-| RNF-02 | Los proveedores (ASR, diarización, LLM, embeddings, BD vectorial) son intercambiables por configuración | Alta | Pendiente | Test | 1.4, 3.2 |
+| RNF-02 | Los proveedores (ASR, diarización, LLM, embeddings, BD vectorial) son intercambiables por configuración | Alta | Parcial | Test | 1.4, 3.2 |
 | RNF-03 | Conector en la nube de ejemplo, desactivado por defecto y con aviso de privacidad | Media | Pendiente | Test + Revisión manual | 3.2 |
-| RNF-04 | Latencia del texto confirmado ≤ 3 s de media | Alta | Pendiente | Experimento | 1.1, 2.1, 2.4 |
-| RNF-05 | El LLM no bloquea la transcripción | Alta | Pendiente | Test | 1.4, 2.3 |
+| RNF-04 | Latencia del texto confirmado ≤ 3 s de media | Alta | Parcial | Experimento | 1.1, 2.1, 2.4 |
+| RNF-05 | El LLM no bloquea la transcripción | Alta | Cumplido | Test | 1.4, 2.3 |
 | RNF-06 | Presupuesto de tokens acotado por llamada al LLM | Alta | Pendiente | Test + Experimento | 4.1 |
-| RNF-07 | Calidad de transcripción (WER) dentro del umbral | Alta | Pendiente | Experimento | 1.1, 6.1 |
-| RNF-08 | Calidad de diarización (DER) dentro del umbral | Alta | Pendiente | Experimento | 1.2, 6.1 |
+| RNF-07 | Calidad de transcripción (WER) dentro del umbral | Alta | Parcial | Experimento | 1.1, 6.1 |
+| RNF-08 | Calidad de diarización (DER) dentro del umbral | Alta | Parcial | Experimento | 1.2, 6.1 |
 | RNF-09 | Tasa de alucinación medida y dentro del umbral | Alta | Pendiente | Experimento | 4.3, 6.1 |
 | RNF-10 | Interfaz en castellano preparada para varios idiomas | Media | Pendiente | Test | 1.5, 5.2 |
 | RNF-11 | La vista en directo se lee de un vistazo | Alta | Pendiente | Revisión manual | 1.5, 5.1 |
-| RNF-12 | Los datos sensibles y secretos nunca entran en el repositorio | Alta | Pendiente | Revisión manual + Test | 1.6 |
+| RNF-12 | Los datos sensibles y secretos nunca entran en el repositorio | Alta | Cumplido | Revisión manual + Test | 1.6 |
 | RNF-13 | Contraseñas guardadas con hash seguro | Alta | Pendiente | Test | 5.5 |
-| RNF-14 | Instalación reproducible y suite de tests ejecutable | Alta | Pendiente | Test | 1.6 |
-| RNF-15 | Toda decisión tecnológica está justificada con un ADR | Alta | Pendiente | Documento | 1.1, 1.2, 1.4, 1.5, 3.2 |
+| RNF-14 | Instalación reproducible y suite de tests ejecutable | Alta | Cumplido | Test | 1.6 |
+| RNF-15 | Toda decisión tecnológica está justificada con un ADR | Alta | Parcial | Documento | 1.1, 1.2, 1.4, 1.5, 3.2 |
 | RNF-16 | Funciona en Windows en el equipo de referencia | Alta | Parcial | Experimento | 0.3, 6.1 |
 | RNF-17 | Una entrevista de 20 min no agota la memoria del equipo de referencia | Media | Pendiente | Experimento | 6.1 |
 | RNF-18 | Evaluación cualitativa con rúbrica humana | Alta | Pendiente | Documento | 6.2 |
@@ -171,8 +171,10 @@ Al terminar, permite revisar, editar y exportar la transcripción y el resumen. 
 - **Descripción:** un WAV se reproduce como si fuera el micrófono, respetando el ritmo real, para evaluar y hacer pruebas repetibles.
 - **Evidencia:** Test · **Tarjeta:** 1.3
 - **Criterios de aceptación:**
-  - [ ] El mismo fichero produce la misma secuencia de bloques en ejecuciones repetidas.
-  - [ ] El resto del sistema no distingue entre esta fuente y el micrófono (misma interfaz `FuenteAudio`).
+  - [x] El mismo fichero produce la misma secuencia de bloques en ejecuciones repetidas.
+  - [x] El resto del sistema no distingue entre esta fuente y el micrófono (misma interfaz `FuenteAudio`).
+- **Nota de estado:** verificado el 2026-12-14 (`tests/test_evaluacion.py::test_fuente_archivo_es_repetible`, `tests/test_arquitectura.py::test_fakes_cumplen_los_puertos`).
+
 
 ### RF-11 · Transcripción en streaming
 - **Descripción:** el ASR local emite texto parcial que se sustituye por texto confirmado, con marcas de tiempo y confianza.
@@ -361,8 +363,10 @@ Al terminar, permite revisar, editar y exportar la transcripción y el resumen. 
 - **Descripción:** el comando `evaluar` (y después la vista de Evaluación) ejecuta el sistema sobre los fragmentos del dataset y calcula WER, DER y latencia extremo a extremo.
 - **Evidencia:** Test + Experimento · **Tarjetas:** 1.3, 6.1
 - **Criterios de aceptación:**
-  - [ ] Las métricas coinciden con valores calculados a mano en un caso de prueba pequeño.
-  - [ ] Cada ejecución guarda un informe con fecha, hardware, configuración y resultados en `docs/tfg/experimentos/`.
+  - [x] Las métricas coinciden con valores calculados a mano en un caso de prueba pequeño.
+  - [x] Cada ejecución guarda un informe con fecha, hardware, configuración y resultados en `docs/tfg/experimentos/`.
+- **Nota de estado:** criterios verificados el 2026-12-14 con casos calculados a mano y un fragmento sintético. Falta la primera ejecución sobre el dataset real (tarjeta 1.1, tras corregir las referencias) y la vista gráfica (6.1).
+
 
 ### RF-39 · Métricas de resumen, alucinación, coste y cobertura
 - **Evidencia:** Experimento · **Tarjeta:** 6.1
@@ -390,10 +394,12 @@ Al terminar, permite revisar, editar y exportar la transcripción y el resumen. 
 - **Evidencia:** Test · **Tarjeta:** 5.5
 - **Criterios de aceptación:**
   - [ ] Borrar una entrevista elimina sus segmentos, resúmenes, sugerencias, documentos, vectores y audio, sin dejar restos en BD ni en disco.
+- **Nota de estado:** el borrado en cascada de la BD y el de los vectores están probados (`test_borrar_entrevista_borra_todo_en_cascada`, `test_almacen_sqlite_vec_cumple_el_puerto`). Falta el borrado del audio en disco y la acción en la interfaz (5.5).
 
 ---
 
 ## Requisitos no funcionales
+
 
 ### RNF-01 · Procesamiento local por defecto
 - **Evidencia:** Test · **Tarjetas:** 1.4, 6.1
@@ -405,6 +411,8 @@ Al terminar, permite revisar, editar y exportar la transcripción y el resumen. 
 - **Evidencia:** Test · **Tarjetas:** 1.4, 3.2
 - **Criterios de aceptación:**
   - [ ] ASR, diarización, LLM, embeddings y base vectorial se usan solo a través de sus interfaces; cambiar de implementación solo requiere tocar la configuración (test con implementaciones simuladas).
+- **Nota de estado:** puertos y fakes definidos y probados (`test_fakes_cumplen_los_puertos`, `test_almacen_sqlite_vec_cumple_el_puerto`); el banco elige motores por nombre. Falta la selección por fichero de configuración de la aplicación (tarjeta 3.2).
+
 
 ### RNF-03 · Conector en la nube de ejemplo
 - **Evidencia:** Test + Revisión manual · **Tarjeta:** 3.2
@@ -417,12 +425,17 @@ Al terminar, permite revisar, editar y exportar la transcripción y el resumen. 
 - **Evidencia:** Experimento · **Tarjetas:** 1.1, 2.1, 2.4
 - **Criterios de aceptación:**
   - [ ] La latencia media desde la emisión del audio hasta el texto confirmado en pantalla es ≤ 3 s en los fragmentos del dataset, en el equipo de referencia.
-  - [ ] Se informa también del percentil 90.
+  - [x] Se informa también del percentil 90.
+- **Nota de estado (2026-12-17):** con el motor elegido (ADR-006), en tiempo real y junto a la diarización, la media por palabra es de 2,56 s y el p90 de 3,74 s en E02, E05 y E07; el peor fragmento es E05, con 2,81 s (`experimentos/2026-12-17_asr_y_diarizacion_streaming.md`, sección 4.2). Falta:
+  - medir con los 10 fragmentos (6.1);
+  - medir hasta la pantalla (2.4): hoy se mide hasta la salida del motor.
 
 ### RNF-05 · El LLM no bloquea el ASR
 - **Evidencia:** Test · **Tarjetas:** 1.4, 2.3
 - **Criterios de aceptación:**
-  - [ ] Con un LLM simulado que tarda 10 s por llamada, la latencia del ASR no aumenta más de un 10 % respecto a la ejecución sin LLM.
+  - [x] Con un LLM simulado que tarda 10 s por llamada, la latencia del ASR no aumenta más de un 10 % respecto a la ejecución sin LLM.
+- **Nota de estado:** verificado el 2026-12-14 con el criterio literal (`test_llm_lento_no_bloquea_la_transcripcion`: audio a velocidad real, LLM de 10 s por llamada, latencia del ASR ≤ 110 % de la ejecución sin LLM). Se volverá a medir con el LLM real en 2.3.
+
 
 ### RNF-06 · Ventana de contexto acotada
 - **Evidencia:** Test + Experimento · **Tarjeta:** 4.1
@@ -433,12 +446,15 @@ Al terminar, permite revisar, editar y exportar la transcripción y el resumen. 
 ### RNF-07 · Calidad de transcripción
 - **Evidencia:** Experimento · **Tarjetas:** 1.1, 6.1
 - **Criterios de aceptación:**
-  - [ ] El WER medio del ASR en streaming sobre el dataset no supera el umbral fijado (**umbral por fijar tras el ADR de la tarjeta 1.1**).
+  - [ ] El WER global del ASR en streaming, en tiempo real sobre las referencias revisadas del dataset, es ≤ **20 %** (umbral fijado en ADR-006).
+- **Nota de estado (2026-12-17):** 16,3 % en E02, E05 y E07 (en tiempo real, con la diarización en marcha). Falta medirlo con los 10 fragmentos (6.1).
 
 ### RNF-08 · Calidad de diarización
 - **Evidencia:** Experimento · **Tarjetas:** 1.2, 6.1
 - **Criterios de aceptación:**
-  - [ ] El DER medio de la diarización en directo sobre el dataset no supera el umbral fijado (**umbral por fijar tras el ADR de la tarjeta 1.2**).
+  - [ ] El DER medio de la diarización en directo sobre el dataset es ≤ **20 %** (collar de 0,25 s, solapes incluidos; umbral fijado en ADR-007).
+  - [ ] El acierto de rol (entrevistador/entrevistado) en directo es ≥ **80 %** de la voz.
+- **Nota de estado (2026-12-17):** DER del 16,6 % y acierto de rol del 86,4 % en E02, E05 y E07, en tiempo real. Falta medirlo con los 10 fragmentos (6.1).
 
 ### RNF-09 · Alucinaciones
 - **Evidencia:** Experimento · **Tarjetas:** 4.3, 6.1
@@ -460,7 +476,9 @@ Al terminar, permite revisar, editar y exportar la transcripción y el resumen. 
 - **Evidencia:** Revisión manual + Test · **Tarjeta:** 1.6
 - **Criterios de aceptación:**
   - [ ] `.gitignore` excluye audio, dataset, BD, modelos y secretos.
-  - [ ] Ningún token ni contraseña aparece en el código; se leen de variables de entorno o de un fichero ignorado.
+  - [x] Ningún token ni contraseña aparece en el código; se leen de variables de entorno o de un fichero ignorado.
+- **Nota de estado:** verificado el 2026-12-14 (`tests/test_repositorio.py`). Además, los informes de evaluación guardan el texto transcrito fuera del repositorio.
+
 
 ### RNF-13 · Contraseñas seguras
 - **Evidencia:** Test · **Tarjeta:** 5.5
@@ -470,13 +488,17 @@ Al terminar, permite revisar, editar y exportar la transcripción y el resumen. 
 ### RNF-14 · Reproducibilidad
 - **Evidencia:** Test · **Tarjeta:** 1.6
 - **Criterios de aceptación:**
-  - [ ] En un equipo limpio, clonar e instalar con un comando deja el entorno listo, y `pytest` pasa.
+  - [x] En un equipo limpio, clonar e instalar con un comando deja el entorno listo, y `pytest` pasa.
+- **Nota de estado:** verificado el 2026-12-14 en el equipo de referencia: `scripts\windows\tareas.ps1 -Accion todo` construye la imagen desde cero (Docker Desktop, GPU visible) y `pytest` pasa 36/36 dentro del contenedor (registro en `D:\TFG\datos\logs\todo.txt`).
+
 
 ### RNF-15 · Decisiones justificadas
 - **Descripción:** el cliente exige justificar todas las decisiones tecnológicas.
 - **Evidencia:** Documento · **Tarjetas:** 1.1, 1.2, 1.4, 1.5, 3.2
 - **Criterios de aceptación:**
   - [ ] Hay un ADR en `DECISIONES.md` para lenguaje, ASR, diarización, LLM, embeddings, BD relacional, base vectorial, tecnología de interfaz, criterio de bloque y método de alucinaciones, cada uno con al menos 2 alternativas comparadas.
+- **Nota de estado (2026-12-17):** hay ADR de lenguaje (002), BD relacional (003), base vectorial (004), interfaz (005), ASR (006, 6 alternativas medidas) y diarización (007, 3 medidas y 2 descartadas con motivo), además del entorno (001). Faltan LLM, *embeddings*, criterio de bloque y método de alucinaciones.
+
 
 ### RNF-16 · Plataforma y equipo de referencia
 - **Evidencia:** Experimento · **Tarjetas:** 0.3, 6.1
@@ -511,5 +533,5 @@ Al terminar, permite revisar, editar y exportar la transcripción y el resumen. 
 - **Base de datos:** local, a elegir; la arquitectura se muestra en esquemas.
 - **Privacidad:** consentimiento para grabar y transcribir; cumplimiento del RGPD; seguridad básica de acceso. Discusión en la memoria de local frente a nube.
 - **Dataset y evaluación:** 10 fragmentos de 10-20 min con material previo y referencias corregidas a mano; evaluación cuantitativa (WER, DER, latencia, coste, métricas de resumen) y cualitativa (rúbrica humana).
-- **Equipo de referencia:** portátil del autor con Windows (hardware por documentar en 0.3).
+- **Equipo de referencia:** equipo del autor con Windows 11, AMD Ryzen 5 5600X, NVIDIA RTX 2060 (12 GB) y 16 GB de RAM; ejecución en Docker con GPU (ADR-001, experimento 2026-12-12).
 - **Normas del proyecto (`CLAUDE.md`):** Claude no interactúa con GitHub; las operaciones remotas las hace el autor.

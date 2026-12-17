@@ -1,0 +1,9 @@
+# Dependencias de los modelos (se instalan en la imagen junto con PyTorch con CUDA 12.8).
+# Versiones validadas en el equipo de referencia en la PoC 0.3 (experimento 2026-12-12).
+# PyTorch y torchaudio se fijan en el Dockerfile, en el MISMO comando, para que pip no los
+# sustituya por otra versión al resolver pyannote (problema documentado en la PoC).
+faster-whisper==1.2.1
+ctranslate2==4.9.3
+pyannote.audio==4.2.0
+# Tarjeta 1.1: candidato de ASR en streaming de otra familia (Kaldi), CPU.
+vosk==0.3.45

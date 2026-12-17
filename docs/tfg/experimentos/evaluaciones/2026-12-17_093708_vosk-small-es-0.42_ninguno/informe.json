@@ -1,0 +1,171 @@
+{
+  "fecha": "2026-12-17T09:37:08",
+  "configuracion": {
+    "fragmentos": [
+      "E02",
+      "E05",
+      "E07"
+    ],
+    "asr": "vosk-small-es-0.42",
+    "diarizador": "ninguno",
+    "tiempo_real": false,
+    "velocidad": 1.0,
+    "tam_bloque_s": 0.1,
+    "limite_s": null,
+    "dir_audio": "/datos/audio",
+    "dir_referencias": "/datos/referencias",
+    "opciones": {},
+    "agc": false,
+    "huella_s": 15.0
+  },
+  "normalizacion_wer": 1,
+  "collar_der_s": 0.25,
+  "equipo": {
+    "sistema": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+    "python": "3.12.16",
+    "procesador": "AMD Ryzen 5 5600X 6-Core Processor",
+    "nucleos_logicos": 12,
+    "ram_gb": 15.6,
+    "docker": true,
+    "paquetes": {
+      "asistente-entrevistas": "0.1.0",
+      "numpy": "2.5.5",
+      "jiwer": "4.0.0",
+      "pyannote.metrics": "4.3.0",
+      "torch": "2.11.0+cu128",
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.3",
+      "pyannote.audio": "4.2.0"
+    },
+    "gpu": "NVIDIA GeForce RTX 2060",
+    "vram_gb": 12.0
+  },
+  "agregado": {
+    "wer_global": 0.4040550325850833,
+    "der_medio": null,
+    "acierto_rol_medio": null,
+    "latencia_confirmado_media_s": 1.1290565118951967,
+    "factor_tiempo_real_medio": 0.06259853102883699,
+    "latencia_confirmado_p90_media_s": 1.4221141336666887,
+    "latencia_parcial_media_s": 0.015277882346020994,
+    "latencia_diarizador_media_s": null,
+    "rtf_computo_asr_medio": 0.06055498406960719,
+    "rtf_computo_diarizador_medio": null,
+    "vram_incremento_mb": 2.0,
+    "ram_pico_mb": 929.25390625
+  },
+  "hipotesis_en": "/datos/evaluaciones/2026-12-17_093708_vosk-small-es-0.42_ninguno",
+  "fragmentos": [
+    {
+      "fragmento": "E02",
+      "duracion_s": 599.5624375,
+      "wer": {
+        "wer": 0.30405405405405406,
+        "sustituciones": 216,
+        "borrados": 99,
+        "inserciones": 135,
+        "aciertos": 1165,
+        "palabras_referencia": 1480
+      },
+      "der": null,
+      "acierto_rol": null,
+      "latencia_confirmado": {
+        "n": 65,
+        "media_s": 1.124582397984606,
+        "mediana_s": 1.2941339609999574,
+        "p90_s": 1.4073530591999996,
+        "max_s": 1.7272913140000128
+      },
+      "latencia_parcial": {
+        "n": 1292,
+        "media_s": 0.012162457849850516,
+        "mediana_s": 0.009766559500008043,
+        "p90_s": 0.021089444300127984,
+        "max_s": 0.08527610600003754
+      },
+      "segundos_reloj": 30.552058777999946,
+      "factor_tiempo_real": 0.05095725960651087,
+      "segundos_excluidos": 0,
+      "modo_latencia": "simulada con cómputo",
+      "rtf_computo_asr": 0.04897904327438011,
+      "rtf_computo_diarizador": null,
+      "latencia_diarizador": {
+        "n": 0
+      }
+    },
+    {
+      "fragmento": "E05",
+      "duracion_s": 900.0,
+      "wer": {
+        "wer": 0.44105615470435106,
+        "sustituciones": 577,
+        "borrados": 519,
+        "inserciones": 90,
+        "aciertos": 1593,
+        "palabras_referencia": 2689
+      },
+      "der": null,
+      "acierto_rol": null,
+      "latencia_confirmado": {
+        "n": 105,
+        "media_s": 1.1042552031809634,
+        "mediana_s": 1.2699484810000143,
+        "p90_s": 1.421259522999975,
+        "max_s": 1.8349153639999258
+      },
+      "latencia_parcial": {
+        "n": 1866,
+        "media_s": 0.017304680669880865,
+        "mediana_s": 0.013378074000002016,
+        "p90_s": 0.03265980950004632,
+        "max_s": 0.11404094699992129
+      },
+      "segundos_reloj": 64.8116021400001,
+      "factor_tiempo_real": 0.07201289126666678,
+      "segundos_excluidos": 0,
+      "modo_latencia": "simulada con cómputo",
+      "rtf_computo_asr": 0.06990070758554819,
+      "rtf_computo_diarizador": null,
+      "latencia_diarizador": {
+        "n": 0
+      }
+    },
+    {
+      "fragmento": "E07",
+      "duracion_s": 900.0,
+      "wer": {
+        "wer": 0.4398523985239852,
+        "sustituciones": 270,
+        "borrados": 278,
+        "inserciones": 48,
+        "aciertos": 807,
+        "palabras_referencia": 1355
+      },
+      "der": null,
+      "acierto_rol": null,
+      "latencia_confirmado": {
+        "n": 150,
+        "media_s": 1.1583319345200211,
+        "mediana_s": 1.2917938779999218,
+        "p90_s": 1.437729818800091,
+        "max_s": 4.321926311999732
+      },
+      "latencia_parcial": {
+        "n": 1364,
+        "media_s": 0.0163665085183316,
+        "mediana_s": 0.012593867999953545,
+        "p90_s": 0.030958287600060443,
+        "max_s": 0.12410539999996217
+      },
+      "segundos_reloj": 58.34289799199996,
+      "factor_tiempo_real": 0.06482544221333329,
+      "segundos_excluidos": 261.89999999999986,
+      "modo_latencia": "simulada con cómputo",
+      "rtf_computo_asr": 0.06278520134889327,
+      "rtf_computo_diarizador": null,
+      "latencia_diarizador": {
+        "n": 0
+      }
+    }
+  ]
+}

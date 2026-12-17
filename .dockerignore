@@ -1,0 +1,12 @@
+.git
+.venv
+**/__pycache__
+**/.pytest_cache
+.ruff_cache
+poc/.venv
+poc/resultados_poc
+docs
+dataset
+*.wav
+*.webm
+*.db

@@ -11,13 +11,13 @@ Hay dos scripts:
 
 El segundo no se pudo ejecutar desde el entorno de Claude porque allí no hay acceso a Hugging Face, de donde se descargan los modelos de Whisper y pyannote. En tu equipo funciona sin problema.
 
-## Forma recomendada: Docker (`EJECUTAR_POC_DOCKER.bat`)
+## Forma recomendada: Docker (`poc/ejecutar_docker.ps1`)
 
 En Windows 11 con **Control inteligente de aplicaciones** (Smart App Control) activo, las DLL de PyTorch con CUDA se bloquean (`WinError 4551`) y no se pueden añadir excepciones. Por eso la PoC se ejecuta en un contenedor Linux, que funciona igual en Windows (Docker Desktop + WSL2), Linux y macOS sin tocar la configuración del sistema.
 
 Requisitos: Docker Desktop en marcha y, para usar la GPU, el controlador NVIDIA de Windows (Docker Desktop la expone al contenedor con `--gpus all`).
 
-Doble clic en `EJECUTAR_POC_DOCKER.bat` (en Linux/macOS: `./ejecutar_docker.sh`). El script:
+Ejecuta `powershell -ExecutionPolicy Bypass -File poc\ejecutar_docker.ps1` (en Linux/macOS: `./ejecutar_docker.sh`). El script:
 
 1. Comprueba que Docker responde (si no, intenta abrir Docker Desktop).
 2. Construye la imagen `tfg-poc:0.3` (`docker/Dockerfile`): Python 3.12, FFmpeg, PyTorch 2.11 con CUDA 12.8, faster-whisper y pyannote.audio. La primera vez descarga unos 4-5 GB.
@@ -27,7 +27,7 @@ Doble clic en `EJECUTAR_POC_DOCKER.bat` (en Linux/macOS: `./ejecutar_docker.sh`)
 
 Los modelos descargados se guardan en el volumen Docker `tfg-modelos`, así que las siguientes ejecuciones no los vuelven a descargar. Todo queda registrado en `resultados_poc/log_docker.txt`.
 
-## Alternativa nativa en Windows (`EJECUTAR_POC.bat`)
+## Alternativa nativa en Windows (`poc/instalar_y_ejecutar.ps1`)
 
 Solo funciona si Smart App Control está desactivado. Crea `.venv`, instala PyTorch con CUDA y las dependencias y ejecuta la PoC. Registro en `resultados_poc/log_instalacion.txt`.
 

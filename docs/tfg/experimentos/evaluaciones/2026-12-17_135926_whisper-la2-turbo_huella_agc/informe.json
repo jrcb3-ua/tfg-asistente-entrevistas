@@ -1,0 +1,192 @@
+{
+  "fecha": "2026-12-17T13:59:26",
+  "configuracion": {
+    "fragmentos": [
+      "E02",
+      "E05",
+      "E07"
+    ],
+    "asr": "whisper-la2-turbo",
+    "diarizador": "huella",
+    "tiempo_real": true,
+    "velocidad": 1.0,
+    "tam_bloque_s": 0.1,
+    "limite_s": null,
+    "dir_audio": "/datos/audio",
+    "dir_referencias": "/datos/referencias",
+    "opciones": {},
+    "agc": true,
+    "huella_s": 15.0
+  },
+  "normalizacion_wer": 1,
+  "collar_der_s": 0.25,
+  "equipo": {
+    "sistema": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+    "python": "3.12.16",
+    "procesador": "AMD Ryzen 5 5600X 6-Core Processor",
+    "nucleos_logicos": 12,
+    "ram_gb": 15.6,
+    "docker": true,
+    "paquetes": {
+      "asistente-entrevistas": "0.1.0",
+      "numpy": "2.5.5",
+      "jiwer": "4.0.0",
+      "pyannote.metrics": "4.3.0",
+      "torch": "2.11.0+cu128",
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.3",
+      "pyannote.audio": "4.2.0"
+    },
+    "gpu": "NVIDIA GeForce RTX 2060",
+    "vram_gb": 12.0
+  },
+  "agregado": {
+    "wer_global": 0.16346850108616945,
+    "der_medio": 0.16589710047817602,
+    "acierto_rol_medio": 0.8637486970520613,
+    "latencia_confirmado_media_s": 2.55949256874888,
+    "factor_tiempo_real_medio": 1.0010080385158904,
+    "latencia_confirmado_p90_media_s": 3.7437668457997617,
+    "latencia_parcial_media_s": 1.584156918147052,
+    "latencia_diarizador_media_s": null,
+    "rtf_computo_asr_medio": null,
+    "rtf_computo_diarizador_medio": null,
+    "vram_incremento_mb": 2830.0,
+    "ram_pico_mb": 2391.25
+  },
+  "hipotesis_en": "/datos/evaluaciones/2026-12-17_135926_whisper-la2-turbo_huella_agc",
+  "fragmentos": [
+    {
+      "fragmento": "E02",
+      "duracion_s": 599.5624375,
+      "wer": {
+        "wer": 0.10608108108108108,
+        "sustituciones": 52,
+        "borrados": 38,
+        "inserciones": 67,
+        "aciertos": 1390,
+        "palabras_referencia": 1480
+      },
+      "der": {
+        "der": 0.10669338320420325,
+        "confusion": 0.021510374922076785,
+        "voz_no_detectada": 0.05094665598005144,
+        "falsa_alarma": 0.034236352302075015,
+        "segundos_referencia": 561.45,
+        "collar_s": 0.25
+      },
+      "acierto_rol": 0.9239713774597496,
+      "latencia_confirmado": {
+        "n": 1509,
+        "media_s": 2.2483898066619585,
+        "mediana_s": 2.169708468999943,
+        "p90_s": 2.8694343309997294,
+        "max_s": 6.1905301269998745
+      },
+      "latencia_parcial": {
+        "n": 1847,
+        "media_s": 1.1892409144563456,
+        "mediana_s": 1.0548649579998255,
+        "p90_s": 1.9033274552000425,
+        "max_s": 7.416638449999937
+      },
+      "segundos_reloj": 600.321045726,
+      "factor_tiempo_real": 1.0012652697676712,
+      "segundos_excluidos": 0,
+      "modo_latencia": "tiempo real",
+      "rtf_computo_asr": null,
+      "rtf_computo_diarizador": null,
+      "latencia_diarizador": {
+        "n": 0
+      }
+    },
+    {
+      "fragmento": "E05",
+      "duracion_s": 900.0,
+      "wer": {
+        "wer": 0.1576794347341019,
+        "sustituciones": 217,
+        "borrados": 98,
+        "inserciones": 109,
+        "aciertos": 2374,
+        "palabras_referencia": 2689
+      },
+      "der": {
+        "der": 0.13804517652758377,
+        "confusion": 0.04760733967177388,
+        "voz_no_detectada": 0.05202688790649724,
+        "falsa_alarma": 0.03841094894931267,
+        "segundos_referencia": 825.65,
+        "collar_s": 0.25
+      },
+      "acierto_rol": 0.8933537591326891,
+      "latencia_confirmado": {
+        "n": 2697,
+        "media_s": 2.8106783786002247,
+        "mediana_s": 2.422032296999987,
+        "p90_s": 4.599332333199709,
+        "max_s": 12.785750626999743
+      },
+      "latencia_parcial": {
+        "n": 4389,
+        "media_s": 1.7929758027192193,
+        "mediana_s": 1.3550333019998106,
+        "p90_s": 3.6537625701998877,
+        "max_s": 12.103512801999386
+      },
+      "segundos_reloj": 900.905777877,
+      "factor_tiempo_real": 1.0010064198633333,
+      "segundos_excluidos": 0,
+      "modo_latencia": "tiempo real",
+      "rtf_computo_asr": null,
+      "rtf_computo_diarizador": null,
+      "latencia_diarizador": {
+        "n": 0
+      }
+    },
+    {
+      "fragmento": "E07",
+      "duracion_s": 900.0,
+      "wer": {
+        "wer": 0.23763837638376384,
+        "sustituciones": 79,
+        "borrados": 141,
+        "inserciones": 102,
+        "aciertos": 1135,
+        "palabras_referencia": 1355
+      },
+      "der": {
+        "der": 0.252952741702741,
+        "confusion": 0.053580447330447,
+        "voz_no_detectada": 0.1668740981240969,
+        "falsa_alarma": 0.032498196248197136,
+        "segundos_referencia": 554.3999999999994,
+        "collar_s": 0.25
+      },
+      "acierto_rol": 0.7739209545637454,
+      "latencia_confirmado": {
+        "n": 1809,
+        "media_s": 2.6194095209844566,
+        "mediana_s": 2.1774218130003646,
+        "p90_s": 3.7625338731998457,
+        "max_s": 15.639024385000539
+      },
+      "latencia_parcial": {
+        "n": 2473,
+        "media_s": 1.7702540372655913,
+        "mediana_s": 1.1248730259994772,
+        "p90_s": 3.7340603635994776,
+        "max_s": 14.215097979000348
+      },
+      "segundos_reloj": 900.677183325,
+      "factor_tiempo_real": 1.0007524259166667,
+      "segundos_excluidos": 261.89999999999986,
+      "modo_latencia": "tiempo real",
+      "rtf_computo_asr": null,
+      "rtf_computo_diarizador": null,
+      "latencia_diarizador": {
+        "n": 0
+      }
+    }
+  ]
+}

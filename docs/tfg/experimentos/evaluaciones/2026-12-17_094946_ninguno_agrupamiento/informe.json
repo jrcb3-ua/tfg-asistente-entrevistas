@@ -1,0 +1,159 @@
+{
+  "fecha": "2026-12-17T09:49:46",
+  "configuracion": {
+    "fragmentos": [
+      "E02",
+      "E05",
+      "E07"
+    ],
+    "asr": "ninguno",
+    "diarizador": "agrupamiento",
+    "tiempo_real": false,
+    "velocidad": 1.0,
+    "tam_bloque_s": 0.1,
+    "limite_s": null,
+    "dir_audio": "/datos/audio",
+    "dir_referencias": "/datos/referencias",
+    "opciones": {},
+    "agc": false,
+    "huella_s": 15.0
+  },
+  "normalizacion_wer": 1,
+  "collar_der_s": 0.25,
+  "equipo": {
+    "sistema": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+    "python": "3.12.16",
+    "procesador": "AMD Ryzen 5 5600X 6-Core Processor",
+    "nucleos_logicos": 12,
+    "ram_gb": 15.6,
+    "docker": true,
+    "paquetes": {
+      "asistente-entrevistas": "0.1.0",
+      "numpy": "2.5.5",
+      "jiwer": "4.0.0",
+      "pyannote.metrics": "4.3.0",
+      "torch": "2.11.0+cu128",
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.3",
+      "pyannote.audio": "4.2.0"
+    },
+    "gpu": "NVIDIA GeForce RTX 2060",
+    "vram_gb": 12.0
+  },
+  "agregado": {
+    "wer_global": null,
+    "der_medio": 0.1748471326047301,
+    "acierto_rol_medio": 0.800420846602576,
+    "latencia_confirmado_media_s": null,
+    "factor_tiempo_real_medio": 0.020344271277587724,
+    "latencia_confirmado_p90_media_s": null,
+    "latencia_parcial_media_s": null,
+    "latencia_diarizador_media_s": 0.5253927442775526,
+    "rtf_computo_asr_medio": null,
+    "rtf_computo_diarizador_medio": 0.018467600499923412,
+    "vram_incremento_mb": 505.0,
+    "ram_pico_mb": 1687.62890625
+  },
+  "hipotesis_en": "/datos/evaluaciones/2026-12-17_094946_ninguno_agrupamiento",
+  "fragmentos": [
+    {
+      "fragmento": "E02",
+      "duracion_s": 599.5624375,
+      "wer": null,
+      "der": {
+        "der": 0.134323626324695,
+        "confusion": 0.04455962240626952,
+        "voz_no_detectada": 0.055926618576899,
+        "falsa_alarma": 0.033837385341526464,
+        "segundos_referencia": 561.45,
+        "collar_s": 0.25
+      },
+      "acierto_rol": 0.8464870742572521,
+      "latencia_confirmado": {
+        "n": 0
+      },
+      "latencia_parcial": {
+        "n": 0
+      },
+      "segundos_reloj": 12.34458470200002,
+      "factor_tiempo_real": 0.020589323029430142,
+      "segundos_excluidos": 0,
+      "modo_latencia": "simulada con cómputo",
+      "rtf_computo_asr": null,
+      "rtf_computo_diarizador": 0.01875364364200039,
+      "latencia_diarizador": {
+        "n": 1177,
+        "media_s": 0.5204956677255801,
+        "mediana_s": 0.507658556000024,
+        "p90_s": 0.5086085660000208,
+        "max_s": 0.9478564919999712
+      }
+    },
+    {
+      "fragmento": "E05",
+      "duracion_s": 900.0,
+      "wer": null,
+      "der": {
+        "der": 0.15194937322109822,
+        "confusion": 0.059500999212741414,
+        "voz_no_detectada": 0.0548053049112818,
+        "falsa_alarma": 0.037643069097075,
+        "segundos_referencia": 825.65,
+        "collar_s": 0.25
+      },
+      "acierto_rol": 0.8714470893235918,
+      "latencia_confirmado": {
+        "n": 0
+      },
+      "latencia_parcial": {
+        "n": 0
+      },
+      "segundos_reloj": 18.09633683800007,
+      "factor_tiempo_real": 0.020107040931111188,
+      "segundos_excluidos": 0,
+      "modo_latencia": "simulada con cómputo",
+      "rtf_computo_asr": null,
+      "rtf_computo_diarizador": 0.018285971693331803,
+      "latencia_diarizador": {
+        "n": 1776,
+        "media_s": 0.5216062413237604,
+        "mediana_s": 0.5076914669999724,
+        "p90_s": 0.5090499235002426,
+        "max_s": 0.9512583360000093
+      }
+    },
+    {
+      "fragmento": "E07",
+      "duracion_s": 900.0,
+      "wer": null,
+      "der": {
+        "der": 0.2382683982683971,
+        "confusion": 0.033125901875901594,
+        "voz_no_detectada": 0.17270562770562614,
+        "falsa_alarma": 0.03243686868686932,
+        "segundos_referencia": 554.3999999999994,
+        "collar_s": 0.25
+      },
+      "acierto_rol": 0.6833283762268838,
+      "latencia_confirmado": {
+        "n": 0
+      },
+      "latencia_parcial": {
+        "n": 0
+      },
+      "segundos_reloj": 18.30280488499966,
+      "factor_tiempo_real": 0.020336449872221843,
+      "segundos_excluidos": 261.89999999999986,
+      "modo_latencia": "simulada con cómputo",
+      "rtf_computo_asr": null,
+      "rtf_computo_diarizador": 0.018363186164438047,
+      "latencia_diarizador": {
+        "n": 1463,
+        "media_s": 0.534076323783317,
+        "mediana_s": 0.5078579510000054,
+        "p90_s": 0.543701790200248,
+        "max_s": 0.9591481409997868
+      }
+    }
+  ]
+}

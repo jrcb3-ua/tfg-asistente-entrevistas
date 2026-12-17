@@ -63,6 +63,12 @@ Cada entrada indica: **clave** (para citar en la memoria), referencia completa, 
 **Wan2018** — Wan, L., Wang, Q., Papir, A., López Moreno, I. (2018). *Generalized End-to-End Loss for Speaker Verification*. IEEE ICASSP 2018. arXiv:1710.10467.
 → Modelo **GE2E** de embeddings de voz (*d-vectors*) que usa Resemblyzer en la prueba de concepto 0.3. Fundamenta la opción «verificación con la huella de voz del entrevistador»: comparar el embedding de cada segmento con una huella registrada antes de empezar.
 
+**Wang2023WeSpeaker** — Wang, H., Liang, C., Wang, S., Chen, Z., Zhang, B., Xiang, X., Deng, Y., Qian, Y. (2023). *Wespeaker: A Research and Production oriented Speaker Embedding Learning Toolkit*. IEEE ICASSP 2023. arXiv:2210.17016. https://github.com/wenet-e2e/wespeaker
+→ Toolkit y modelos de *embeddings* de hablante. El modelo ResNet34 (versión de pyannote, `pyannote/wespeaker-voxceleb-resnet34-LM`) es el extractor de la huella del entrevistador y del agrupamiento en línea en 1.2 (ADR-007).
+
+**Silero2024** — Silero Team (2024). *Silero VAD: pre-trained enterprise-grade Voice Activity Detector (VAD), Number Detector and Language Classifier*. Repositorio de GitHub, licencia MIT. https://github.com/snakers4/silero-vad
+→ Detector de voz ligero (≈ 1 ms por bloque en CPU) que usan la línea base de ASR por enunciados (ADR-006) y la diarización en línea (ADR-007). Va incluido en faster-whisper.
+
 ## T3 · Resumen de diálogos y reuniones; ventana de contexto
 
 **Rennard2023** — Rennard, V., Shang, G., Hunter, J., Vazirgiannis, M. (2023). *Abstractive Meeting Summarization: A Survey*. Transactions of the ACL, 11, 861-884.

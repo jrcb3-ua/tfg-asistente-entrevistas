@@ -25,7 +25,7 @@
 
 | # | Qué | Tiempo | Instrucciones |
 |---|---|---|---|
-| 1 | ~~Ejecutar `poc/poc_offline.py` en tu portátil~~ **Hecho el 14/12 con `EJECUTAR_POC_DOCKER.bat`** | — | `poc/README.md` (incluye cómo sacar el token de Hugging Face) |
+| 1 | ~~Ejecutar `poc/poc_offline.py` en tu portátil~~ **Hecho el 14/12 con `poc/ejecutar_docker.ps1`** | — | `poc/README.md` (incluye cómo sacar el token de Hugging Face) |
 | 2 | ~~Descargar 2 entrevistas de Zenodo~~ **Hecho el 14/12** | — | `dataset/FUENTES.md`, apartado A |
 | 3 | ~~Grabar 3 simulaciones~~ **No necesario: 4 entrevistas de trabajo obtenidas de YouTube el 14/12** | — | `dataset/FUENTES.md`, apartado B |
 | 4 | ~~Anotar las URL de los vídeos~~ **Hecho el 14/12** | — | `dataset/CATALOGO.md`, nota 1 |
